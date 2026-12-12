@@ -1,0 +1,31 @@
+name: ocr_question_bank
+description: 离线题库 App：导入 Excel/Word/TXT，摄像头 OCR 拍照搜题，端侧推理自动使用 GPU/NPU。
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.13.0
+  archive: ^4.7.1
+  xml: ^7.2.0
+  pinyin: ^3.3.0
+  paddle_ocr_native: ^0.1.1
+  camera: ^0.12.2
+  image_picker: ^1.2.4
+  file_picker: ^13.6.1
+  permission_handler: 11.3.1
+  path_provider: ^2.1.6
+  sqflite: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
